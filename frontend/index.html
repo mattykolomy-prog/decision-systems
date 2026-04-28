@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTC Oracle Master</title>
+    <meta
+      name="description"
+      content="Cold, jasný a emoční sales web + AI chatbot BTC Oracle Master pro mobil i desktop."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <p class="eyebrow">BTC ORACLE MASTER</p>
+        <h1>Stop hádání. Začni rozhodovat jako profesionál.</h1>
+        <p class="lead">
+          Trh neodpouští chaos. Tenhle AI oracle je postavený na disciplíně, scénářích a řízení
+          rizika. Přesně to, co běžný retail ignoruje.
+        </p>
+        <div class="cta-row">
+          <a href="#chat" class="btn btn-primary">Spustit Oracle Chat</a>
+          <a href="#offer" class="btn btn-secondary">Zjistit nabídku</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section dark" id="offer">
+        <div class="container grid-3">
+          <article class="card">
+            <h2>Cold analýza</h2>
+            <p>
+              Bez hype, bez copium. Jen tvrdá interpretace trhu, klíčové úrovně a pravděpodobné
+              scénáře.
+            </p>
+          </article>
+          <article class="card">
+            <h2>Jasné kroky</h2>
+            <p>
+              Každá odpověď tě posouvá k akci: co sledovat, co nedělat, kdy čekat a kdy chránit
+              kapitál.
+            </p>
+          </article>
+          <article class="card">
+            <h2>Emoční kontrola</h2>
+            <p>
+              FOMO a panika ničí účty. Oracle tě vrací k systému, klidu a dlouhodobé konzistenci.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="chat">
+        <div class="container chat-wrap">
+          <div class="chat-header">
+            <h2>BTC Oracle Chat</h2>
+            <p>
+              Napiš svůj dotaz na Bitcoin, sentiment nebo risk. Odpověď dostaneš ve stylu:
+              stručně, tvrdě, použitelné.
+            </p>
+          </div>
+
+          <div id="chatWindow" class="chat-window" aria-live="polite"></div>
+
+          <form id="chatForm" class="chat-form">
+            <input
+              id="messageInput"
+              name="message"
+              type="text"
+              placeholder="Např.: Jak řídit risk při volatilitě BTC tento týden?"
+              autocomplete="off"
+              required
+            />
+            <button type="submit" id="sendBtn">Odeslat</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>BTC Oracle Master — systém pro čistá rozhodnutí, ne impulzivní klikání.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
